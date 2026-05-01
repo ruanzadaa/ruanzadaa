@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
 **ruanzadaa/ruanzadaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +13,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## Ruan Luiz
+
+### Sobre mim
+
+- Estudante de Ciência da Computação
+- Participando do bootcamp da Aponti
+- Aprendendo Git e GitHub
